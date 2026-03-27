@@ -1,0 +1,341 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: FlexDesk
+meta:
+  id: wrk_4c016312520d41afa30c473bf0633588
+  created: 1774619052722
+  modified: 1774619052722
+  description: ""
+collection:
+  - name: Bookings
+    meta:
+      id: fld_74164171e8074c17a9bd2a9c4f403f24
+      created: 1774619071607
+      modified: 1774619071607
+      sortKey: -1774619071607
+      description: ""
+    children:
+      - url: localhost:3000/api/bookings/:id
+        name: /api/bookings/:id
+        meta:
+          id: req_736db16166b24f66b98cd5725b539c97
+          created: 1774619155421
+          modified: 1774622724859
+          isPrivate: false
+          description: ""
+          sortKey: -1774619155422
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "1"
+      - url: localhost:3000/api/bookings/:id
+        name: /api/bookings/:id
+        meta:
+          id: req_a888af8d8b1e4a8195ebc524e798332f
+          created: 1774619749526
+          modified: 1774625432812
+          isPrivate: false
+          description: ""
+          sortKey: -1774619749526
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"startDate" : "2026-03-28 15:23:38",
+            	"endDate" : "2026-03-28 19:23:38",
+            	"spaceId" : 1,
+            	"userId" : "test"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "1"
+      - url: localhost:3000/api/bookings
+        name: /api/bookings
+        meta:
+          id: req_399f92d6761947e6bd11f945293af70f
+          created: 1774619751668
+          modified: 1774626107751
+          isPrivate: false
+          description: ""
+          sortKey: -1774619751668
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            [
+            	{
+            		"startDate" : "2026-03-27T15:22:23.388Z",
+            		"endDate" : "2026-03-27T19:22:23.388Z",
+            		"spaceId" : 1,
+            		userId : ""
+            	}
+            ]
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/api/bookings/:id
+        name: /api/bookings/:id
+        meta:
+          id: req_158e6d9fd3ac4d7b89ab836ef4c11a7a
+          created: 1774619753873
+          modified: 1774625948050
+          isPrivate: false
+          description: ""
+          sortKey: -1774619753873
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "1"
+      - url: localhost:3000/api/bookings
+        name: /api/bookings
+        meta:
+          id: req_df78e55e16ea4ca8a647482c800fa8f9
+          created: 1774619755817
+          modified: 1774619782797
+          isPrivate: false
+          description: ""
+          sortKey: -1774619755817
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Spaces
+    meta:
+      id: fld_dee3cea7717a44ecb0ef70ba7a673c39
+      created: 1774619121158
+      modified: 1774619121158
+      sortKey: -1774619121158
+      description: ""
+    children:
+      - url: localhost:3000/api/spaces/:id
+        name: /api/spaces/:id
+        meta:
+          id: req_f4fa62ff8dcc4809a3a031ac71a3ed4e
+          created: 1774619689585
+          modified: 1774625698497
+          isPrivate: false
+          description: ""
+          sortKey: -1774619689585
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "1"
+      - url: localhost:3000/api/spaces
+        name: /api/spaces
+        meta:
+          id: req_80679f2fdde94fb380624d3a30a33284
+          created: 1774619691782
+          modified: 1774619717595
+          isPrivate: false
+          description: ""
+          sortKey: -1774619691782
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: users
+    meta:
+      id: fld_3f5320d2708241caa39c26f6f5231756
+      created: 1774619126764
+      modified: 1774619126764
+      sortKey: -1774619126764
+      description: ""
+    children:
+      - url: localhost:3000/api/users/me/:id
+        name: /api/users/me
+        meta:
+          id: req_78cd610ea1084c6a88fa93aa7b03d4fe
+          created: 1774619653290
+          modified: 1774625933545
+          isPrivate: false
+          description: ""
+          sortKey: -1774619653290
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: test
+  - name: Auth
+    meta:
+      id: fld_bcb44d5c89684fee8d22fb29d7cb4ab6
+      created: 1774619134115
+      modified: 1774619134115
+      sortKey: -1774619134115
+      description: ""
+    children:
+      - url: localhost:3000/api/auth/sign-in
+        name: /api/sign-in
+        meta:
+          id: req_9d81a0058d544698bfd5a36b3ab5115c
+          created: 1774619550964
+          modified: 1774623548555
+          isPrivate: false
+          description: ""
+          sortKey: -1774619605692
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email" : "test@test.fr"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/api/auth/sign-up
+        name: /api/sign-up
+        meta:
+          id: req_afcf8f981d03453fa67d1f1c27171447
+          created: 1774619609331
+          modified: 1774627076805
+          isPrivate: false
+          description: ""
+          sortKey: -1774619605792
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "test",
+            	"email": "test@test.fr",
+            	"password": "12345678"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_e5d99bb9fb5d1b3a5d911072f571e471c2fd5baa
+    created: 1774619052757
+    modified: 1774619052757
+environments:
+  name: Base Environment
+  meta:
+    id: env_e5d99bb9fb5d1b3a5d911072f571e471c2fd5baa
+    created: 1774619052752
+    modified: 1774619052752
+    isPrivate: false
